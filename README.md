@@ -29,8 +29,18 @@ For futher information yo can refer my [Resume](./Sai%20Sushant%20Koranne-Resume
 
 Video:
 <div style="display: flex; justify-content: center; gap: 16px; max-width: 1300px; margin: 0 auto;">
-  <iframe src="https://www.youtube.com/embed/2b42L__lZoU" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);" allow="autoplay" allowfullscreen></iframe>
-  <iframe src="https://www.youtube.com/embed/pIatowv1y8M" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);" allow="autoplay" allowfullscreen></iframe>
+  <iframe
+    src="https://www.youtube.com/embed/2b42L__lZoU"
+    style="flex: 1; aspect-ratio: 4 / 3; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
+  <iframe
+    src="https://www.youtube.com/embed/pIatowv1y8M"
+    style="flex: 1; aspect-ratio: 4 / 3; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"
+    allow="autoplay"
+    allowfullscreen>
+  </iframe>
 </div>
 
 ### Maniacs(Unity)

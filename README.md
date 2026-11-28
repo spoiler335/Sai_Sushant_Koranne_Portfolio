@@ -29,8 +29,8 @@ For futher information yo can refer my [Resume](./Sai%20Sushant%20Koranne-Resume
 
 Video:
 <div style="display: flex; justify-content: center; gap: 16px; max-width: 1300px; margin: 0 auto;">
-  <iframe src="https://www.youtube.com/embed/2b42L__lZoU" style="flex: 1; aspect-ratio: 4 / 3; border: 0;" allow="autoplay" allowfullscreen></iframe>
-  <iframe src="https://www.youtube.com/embed/pIatowv1y8M" style="flex: 1; aspect-ratio: 4 / 3; border: 0;" allow="autoplay" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/2b42L__lZoU" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);" allow="autoplay" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/pIatowv1y8M" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);" allow="autoplay" allowfullscreen></iframe>
 </div>
 
 ### Maniacs(Unity)
@@ -43,7 +43,7 @@ Description:
 4. Player can collect diffent types of melee/shooting weapons to kill the zombies.
 
 Video: 
-<iframe src="https://www.youtube.com/embed/YiSdhmQq9RY" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/YiSdhmQq9RY" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Little-Adventure(Unity)
 
@@ -56,7 +56,7 @@ Description:
 5. When the player destroyes the enimes in all regions the game is completed.  
 
 Video: 
-<iframe src="https://www.youtube.com/embed/MS0hBhmG8SY" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/MS0hBhmG8SY" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Multiplayer Top Spin Game(Unity)
 
@@ -69,7 +69,7 @@ Description:
 6. Whenever a player's speed becomes zero, he loses.
 
 Video: 
-<iframe src="https://www.youtube.com/embed/XFNV0KTawU4" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/XFNV0KTawU4" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Bomberman(Unity)
 
@@ -81,7 +81,7 @@ Description:
 5. When there are only 2 enemies remaining, they move away from the player as far as possible.
 
 Video: 
-<iframe src="https://www.youtube.com/embed/Dw_dUJbwEas" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/Dw_dUJbwEas" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Snake Game(Unity)
 
@@ -95,7 +95,7 @@ Description:
 6. If the the Player attcts the head of the enemy the enemy is dead.
 
 Video: 
-<iframe src="https://www.youtube.com/embed/xPQqw40An-s" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/xPQqw40An-s" width="640" height="480" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);" allow="autoplay"></iframe>
 
 ### Obstacles Path(Unreal)
 
@@ -105,7 +105,7 @@ Description:
 3. The player has to go through these obstacles and reach his final destination.
 
 Video: 
-<iframe src="https://www.youtube.com/embed/wqA9bi4vpoI" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/wqA9bi4vpoI" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Warehouse Wreckage(Unreal)
 
@@ -115,7 +115,7 @@ Description:
 3. Hit Some Cans using those Projectiles and the Cans Fall Down.
 
 Video:
-<iframe src="https://www.youtube.com/embed/cjC4mtLGov8" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/cjC4mtLGov8" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Racing Game Using Reinforcement Learning(Unity)
 
@@ -135,7 +135,7 @@ Descrption:
 4. Efficient Object Management: Applied patterns such as Object Pool (implicitly or explicitly) to manage bullet and enemy instances, optimizing performance by reducing object instantiation and destruction overhead.
 
 Video:
-<iframe src="https://www.youtube.com/embed/rV2u6_DlC0s" width="640" height="480" allow="autoplay"></iframe>
+<iframe src="https://www.youtube.com/embed/rV2u6_DlC0s" width="640" height="480" allow="autoplay" style="border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);"></iframe>
 
 ### Audio Engine Usimg C++ in Multithread Aritechture
 

@@ -1,9 +1,12 @@
----
-layout: default
-title: Sai Sushant Koranne | Game & Engine Programmer
----
-
-<link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: "Sai Sushant Koranne | Game & Engine Programmer" }}</title>
+  <link rel="stylesheet" href="{{ '/assets/portfolio.css' | relative_url }}">
+</head>
+<body style="margin: 0; padding: 0;">
 
 <div class="hud-shell">
   <span class="hud-corner tl" aria-hidden="true"></span>
@@ -394,3 +397,5 @@ title: Sai Sushant Koranne | Game & Engine Programmer
     </div>
   </footer>
 </div>
+</body>
+</html>

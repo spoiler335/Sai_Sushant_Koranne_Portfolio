@@ -5,31 +5,33 @@ Welcome to my game development portfolio! Here you can find a collection of the 
 
 I’m a Game Programmer in training at DePaul University, with 3 years of industry experience split between game development and software engineering. I specialize in C#, Unity, C++, and Unreal Engine, and I’ve worked across both 2D and 3D projects—from building gameplay systems to refining player interactions. What excites me most is crafting worlds and mechanics that pull players in and keep them engaged, blending technical precision with creative design.
 
-For futher information you can refer my [Resume](./Sai%20Sushant%20Koranne-Resume.pdf).
+For futher information yo can refer my [Resume](./Sai%20Sushant%20Koranne-Resume.pdf).
 
 
 ## My Work
 
-### Game Engine By Dx11 Abstraction using C++
+### Game Engine By Dx11 Abstraction using C++ With Data Oriented ECS
 
-1. **DirectX 11 Rendering Pipeline:** Architected a high-performance custom rendering pipeline in C++ by abstracting DirectX 11, providing low-level control over GPU resources, swap chains, and shader pipelines.
+1. **DirectX 11 Rendering Pipeline:** Architected a high-performance custom rendering pipeline in C++ abstracting DirectX 11, providing low-level control over GPU resources, swap chains, structured buffers, and shader pipelines.
+2. **Hybrid OOP-to-ECS Architecture:** Engineered a data-oriented Entity Component System (ECSManager) beneath an existing OOP GameObject facade layer, strictly separating pure POD components (TransformComponent, HierarchyComponent, SkinComponent, AnimMultiComponent) from dedicated update and rendering systems while keeping scene setup ergonomic.
+3. **Cache-Friendly Component Storage & ID Recycling:** Built templated ComponentContainer<T> pools paired with a pre-allocated EntityMan free-list scaling to 1,048,576 entities, using swap-and-pop compaction with an activeCount cursor to overwrite removed slots in place and eliminate heap churn during runtime scene transitions.
+4. **Extensible Gameplay System Framework:** Designed a modular gameplay architecture combining type erasure (SystemBase), the Template Method pattern (CustomSystem<T>), and compile-time static instance routing to execute OnStart, OnUpdate, and OnDestroy hooks over packed component arrays without runtime type-map overhead.
 
-2. **Custom Math Library:** Built a SIMD-optimized math library from scratch (Vectors, Matrices, Quaternions) to support real-time 3D rendering and scene transformations.
+5. **Hierarchical Scene Graph & Transformation Systems:** Evolved the engine's Parent-Child-Sibling (PCS) scene graph into a flat, intrusive Left-Child Right-Sibling (LCRS) HierarchyComponent, unifying foundational 3D Translation, Rotation, and Scaling propagation with an iterative reverse-BFS teardown (DestroySubTree) for cycle-safe, leak-free scene unloading.
 
-3. **PCS Tree Architecture:** Designed a Parent-Child-Sibling (PCS) Tree data structure for the scene graph, ensuring efficient spatial management and hierarchical transformation propagation.
+6. **GPU Skeletal Animation & Cascaded Multi-Anim Blend Tree:** Implemented compute-shader vertex skinning and an $N$-clip GPU blend tree (ComputeBlend_MultiAnim) using HLSL compute shaders (MixerA/B/C, WorldComputeC) and extracted hierarchy tables, chaining UAV bone buffers for parallelized bone transformations, simultaneous multi-clip blending, and frame-rate-independent 2,000 ms crossfades.
 
-4. **GLB Asset Parsing & Data Extraction:** Integrated tinygltf to parse industry-standard .glb files, extracting raw mesh data, texture UVs, and animation data, including joint tables and hierarchy tables for skeleton mapping.
+7. **Custom SIMD Math Library:** Built a SIMD-optimized math library from scratch (Vectors, 4x4 Matrices, Quaternions) supporting real-time 3D transformations, linear algebra operations, and quaternion interpolation.
 
-5. **Protocol Buffer Serialization:** Developed a custom converter tool using Google Protocol Buffers to serialize extracted raw asset data into optimized, engine-readable binary messages.
+8. **GLB Asset Pipeline & Protocol Buffer Serialization:** Integrated tinygltf to parse industry-standard .glb files—extracting raw meshes, texture UVs, joint tables, and skeleton hierarchy tables—and developed a custom converter tool using Google Protocol Buffers to serialize assets into optimized binary messages.
 
-6. **Efficient Runtime Loading:** Engineered a custom File Library that deserializes binary assets at runtime, significantly reducing load times compared to standard text-based formats.
-
-7. **Skeletal Animation & Skinning:** Implemented a comprehensive animation system leveraging the extracted hierarchy tables, utilizing compute shaders for highly parallelized vertex skinning calculations to achieve real-time, high-performance bone transformations.
-
-8. **Core Transformation Systems:** Programmed foundational 3D systems for Translation, Rotation, and Scaling, demonstrating a deep practical application of linear algebra and scene management.
+9. **Efficient Runtime Asset Loading:** Engineered a custom File Library to deserialize binary Protobuf assets directly at runtime, significantly reducing load times compared to standard text-based formats
 
 Video:
-<iframe src="https://www.youtube.com/embed/2b42L__lZoU" width="640" height="480" allow="autoplay"></iframe>
+<div style="display: flex; gap: 16px;">
+  <iframe src="https://www.youtube.com/embed/2b42L__lZoU" style="flex: 1; aspect-ratio: 4 / 3; border: 0;" allow="autoplay" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/pIatowv1y8M" style="flex: 1; aspect-ratio: 4 / 3; border: 0;" allow="autoplay" allowfullscreen></iframe>
+</div>
 
 ### Maniacs(Unity)
 

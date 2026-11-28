@@ -28,7 +28,7 @@ For futher information yo can refer my [Resume](./Sai%20Sushant%20Koranne-Resume
 9. **Efficient Runtime Asset Loading:** Engineered a custom File Library to deserialize binary Protobuf assets directly at runtime, significantly reducing load times compared to standard text-based formats
 
 Video:
-<div style="display: flex; gap: 16px;">
+<div style="display: flex; justify-content: center; gap: 16px; max-width: 1300px; margin: 0 auto;">
   <iframe src="https://www.youtube.com/embed/2b42L__lZoU" style="flex: 1; aspect-ratio: 4 / 3; border: 0;" allow="autoplay" allowfullscreen></iframe>
   <iframe src="https://www.youtube.com/embed/pIatowv1y8M" style="flex: 1; aspect-ratio: 4 / 3; border: 0;" allow="autoplay" allowfullscreen></iframe>
 </div>

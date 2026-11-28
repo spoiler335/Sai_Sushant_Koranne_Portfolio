@@ -714,3 +714,25 @@ body>footer,
         align-items: flex-start;
     }
 }
+
+/* Hide Merlot header ribbon, footer ribbon, and spacers */
+div.shell>header,
+div.shell>footer,
+#downloads,
+#no-downloads,
+span.banner-fix,
+#forkme_banner {
+    display: none !important;
+}
+
+/* Remove Merlot's beige box, shadows, and narrow column */
+div.shell,
+section#main_content {
+    width: 100% !important;
+    max-width: 1360px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgGlowTop" cx="50%" cy="10%" r="70%">
+      <stop offset="0%" stop-color="#112642" />
+      <stop offset="45%" stop-color="#081120" />
+      <stop offset="100%" stop-color="#03060c" />
+    </radialGradient>
+
+    <radialGradient id="cyanAura" cx="18%" cy="35%" r="32%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="amberAura" cx="84%" cy="68%" r="28%">
+      <stop offset="0%" stop-color="#ff9d00" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#ff9d00" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="minorGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00f2fe" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+
+    <pattern id="majorGrid" width="200" height="200" patternUnits="userSpaceOnUse">
+      <rect width="200" height="200" fill="url(#minorGrid)" />
+      <path d="M 200 0 L 0 0 0 200" fill="none" stroke="#00f2fe" stroke-opacity="0.11" stroke-width="1.2" />
+    </pattern>
+
+    <linearGradient id="wireFadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="wireFadeRight" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Atmospheric Backdrop -->
+  <rect width="1920" height="1080" fill="url(#bgGlowTop)" />
+  <rect width="1920" height="1080" fill="url(#majorGrid)" />
+  <rect width="1920" height="1080" fill="url(#cyanAura)" />
+  <rect width="1920" height="1080" fill="url(#amberAura)" />
+
+  <!-- Top-Right 3D Wireframe Terrain Wave -->
+  <g fill="none" stroke="url(#wireFadeRight)" stroke-width="1.1">
+    <path d="M 1340 160 Q 1520 80 1660 170 T 1940 120" />
+    <path d="M 1360 190 Q 1540 110 1680 200 T 1940 155" />
+    <path d="M 1380 220 Q 1560 140 1700 230 T 1940 190" />
+    <path d="M 1400 250 Q 1580 170 1720 260 T 1940 225" />
+    <path d="M 1420 280 Q 1600 200 1740 290 T 1940 260" />
+    <path d="M 1440 310 Q 1620 230 1760 320 T 1940 295" />
+    <path d="M 1470 120 L 1540 295" stroke-opacity="0.45" />
+    <path d="M 1570 115 L 1640 305" stroke-opacity="0.45" />
+    <path d="M 1670 155 L 1740 315" stroke-opacity="0.45" />
+    <path d="M 1780 140 L 1850 300" stroke-opacity="0.45" />
+  </g>
+
+  <!-- Bottom-Left Perspective Wireframe Grid -->
+  <g fill="none" stroke="url(#wireFadeLeft)" stroke-width="1.1">
+    <path d="M -20 790 L 340 760 L 440 870 L 60 930 Z" />
+    <path d="M 20 825 L 365 790" />
+    <path d="M 45 860 L 395 825" />
+    <path d="M 70 895 L 420 855" />
+    <path d="M 70 783 L 150 915" />
+    <path d="M 160 775 L 245 900" />
+    <path d="M 250 767 L 340 885" />
+  </g>
+
+  <!-- Left Blueprint Circuit Traces -->
+  <g fill="none" stroke="#00f2fe" stroke-opacity="0.22" stroke-width="1.5">
+    <polyline points="44,120 44,410 110,476 110,690" />
+    <polyline points="84,180 84,360 142,418 142,560" />
+    <polyline points="168,70 168,260 220,312" />
+    <circle cx="44" cy="120" r="4" fill="#00f2fe" fill-opacity="0.55" />
+    <circle cx="110" cy="690" r="4" fill="#00f2fe" fill-opacity="0.55" />
+    <circle cx="142" cy="560" r="3.5" fill="#ff9d00" fill-opacity="0.7" />
+    <circle cx="220" cy="312" r="3.5" fill="#00f2fe" fill-opacity="0.55" />
+  </g>
+
+  <!-- Right Blueprint Circuit Traces -->
+  <g fill="none" stroke="#00f2fe" stroke-opacity="0.2" stroke-width="1.5">
+    <polyline points="1876,340 1876,680 1810,746 1810,960" />
+    <polyline points="1836,420 1836,640 1774,702 1774,840" />
+    <circle cx="1876" cy="340" r="4" fill="#00f2fe" fill-opacity="0.5" />
+    <circle cx="1810" cy="960" r="4" fill="#ff9d00" fill-opacity="0.65" />
+    <circle cx="1774" cy="840" r="3.5" fill="#00f2fe" fill-opacity="0.5" />
+  </g>
+
+  <!-- Subtle Technical Reticles & Corner Frame Marks -->
+  <g stroke="#00f2fe" stroke-opacity="0.28" stroke-width="1.2" fill="none">
+    <path d="M 32 54 L 32 32 L 54 32" />
+    <path d="M 1866 32 L 1888 32 L 1888 54" />
+    <path d="M 32 1026 L 32 1048 L 54 1048" />
+    <path d="M 1866 1048 L 1888 1048 L 1888 1026" />
+    <!-- Crosshairs -->
+    <path d="M 240 620 L 260 620 M 250 610 L 250 630" />
+    <path d="M 1660 440 L 1680 440 M 1670 430 L 1670 450" />
+  </g>
+</svg>
